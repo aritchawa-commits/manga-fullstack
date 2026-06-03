@@ -1,0 +1,38 @@
+:root{
+  --bg: #000000;         /* ดำล้วน */
+  --panel: #121826;
+  --header: #0f172a;
+  --border: #1f2937;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --link: #60a5fa;
+  --accent: #22d3ee;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+a:hover { opacity: 0.9; }
+
+header {
+  background: var(--header);
+  border-bottom: 1px solid var(--border);
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+
+/* utility เล็ก ๆ */
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
